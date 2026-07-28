@@ -1,0 +1,18 @@
+{
+  "investor_id": "INV_0042",
+  "age": 32,
+  "gender": "Female",
+  "dependents": 1,
+  "occupation": "Professional",
+  "income_band": "12-18 LPA",
+  "existing_investments": ["Mutual Funds", "Fixed Deposits"],
+  "investable_amount": 500000,
+  "monthly_savings": 25000,
+  "horizon_years": 5,
+  "risk_appetite": "medium",
+  "trading_frequency": "low",
+  "preferred_return": "moderate growth with some stability",
+  "sector_preferences": ["Technology", "Renewable Energy", "Healthcare"],
+  "market_cap_preference": ["large", "mid"],
+  "exclusions": ["tobacco", "alcohol", "gambling"]
+}
